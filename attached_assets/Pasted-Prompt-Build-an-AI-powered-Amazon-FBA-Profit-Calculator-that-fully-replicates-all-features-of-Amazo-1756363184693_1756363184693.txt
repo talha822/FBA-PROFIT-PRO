@@ -1,0 +1,89 @@
+Prompt:
+Build an AI-powered Amazon FBA Profit Calculator that fully replicates all features of Amazon’s official FBA calculator, with accurate fee structures, profit analysis, and multi-country support.
+
+Core Functionalities & Calculations:
+
+User Inputs:
+
+Product Selling Price
+
+Cost of Goods (COGS)
+
+Shipping to Amazon (per unit)
+
+Product Dimensions (length, width, height)
+
+Product Weight
+
+Category Selection (to apply referral fee % automatically)
+
+Advertising Cost per Unit (optional)
+
+Additional Costs (customs, duties, VAT/GST, packaging, etc.)
+
+Automatic Fee Calculations:
+
+Amazon Referral Fee = Selling Price × Referral % (depends on category & marketplace)
+
+FBA Fulfillment Fee = Based on product size tier & weight
+
+Monthly Storage Fee = Based on cubic feet (calculated from dimensions × storage rate)
+
+Long-Term Storage Fee (optional toggle)
+
+Closing Fee / Fixed Fee (for certain marketplaces like India)
+
+Outputs & Profitability Metrics:
+
+Total Amazon Fees (Referral + FBA + Storage)
+
+Total Cost per Unit (COGS + Shipping + Fees + Ads + Misc.)
+
+Net Profit per Unit
+
+Net Profit Margin % = (Net Profit ÷ Selling Price) × 100
+
+ROI % = (Net Profit ÷ Cost of Goods) × 100
+
+Break-Even Price (minimum selling price to cover costs)
+
+Break-Even Units (how many units must be sold to recover costs)
+
+Minimum Price Recommendation (to stay profitable after fees)
+
+Profit/Loss Projection (per 100, 500, 1000 units)
+
+Multi-Country Support:
+
+User selects Amazon Marketplace (US, UK, CA, DE, JP, IN, etc.)
+
+Apply local FBA fees, referral fees, and storage rates automatically
+
+Convert results into local marketplace currency
+
+AI Enhancements:
+
+AI suggestions for optimal selling price to achieve target ROI%
+
+“What-if” analysis: if price is changed, recalculate profit instantly
+
+Predictive analysis: e.g., “If ad spend increases by 10%, profit will drop by X%”
+
+Auto-update fee structure from Amazon (if API available)
+
+UI Requirements:
+
+Clean, minimal dashboard layout
+
+Input section on left → Results section on right
+
+Profit breakdown table (COGS, Shipping, Amazon Fees, Storage, Ads, Total Profit)
+
+Graphs for Profit vs Price and Profit vs Units Sold
+
+Export results to Excel / PDF
+
+Mobile responsive + dark mode
+
+Goal:
+Deliver a complete AI-powered FBA calculator that matches Amazon’s official calculator functions, works across all countries, and provides sellers with clear profitability insights for better decision-making.
